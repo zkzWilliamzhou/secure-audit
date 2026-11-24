@@ -179,7 +179,7 @@ function formatHTML(result: AuditResult): string {
   lines.push('  <meta name="viewport" content="width=device-width, initial-scale=1.0">');
   lines.push('  <title>SecureAudit Report</title>');
   lines.push('  <style>');
-  linespush('    * { box-sizing: border-box; margin: 0; padding: 0; }');
+  lines.push('    * { box-sizing: border-box; margin: 0; padding: 0; }');
   lines.push('    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; padding: 20px; background: #f5f5f5; }');
   lines.push('    .container { max-width: 900px; margin: 0 auto; background: white; padding: 30px; border-radius: 8px; box-shadow: 0 2px 4px rgba(0,0,0,0.1); }');
   lines.push('    h1 { color: #333; margin-bottom: 20px; }');
@@ -205,7 +205,7 @@ function formatHTML(result: AuditResult): string {
   lines.push('<body>');
   lines.push('  <div class="container">');
   
-  linespush(`    <h1>🔒 Security Audit Report</h1>`);
+  lines.push(`    <h1>🔒 Security Audit Report</h1>`);
   
   lines.push('    <div class="summary">');
   lines.push('      <div class="severity-box critical">');
@@ -232,14 +232,14 @@ function formatHTML(result: AuditResult): string {
     for (const finding of result.findings) {
       lines.push(`    <div class="finding ${finding.severity}">`);
       lines.push('      <div class="finding-header">');
-      linespush(`        <span class="rule-id">${finding.ruleId}</span>`);
-      linespush(`        <span style="color: ${severityColors[finding.severity]}; font-weight: bold;">${finding.severity.toUpperCase()}</span>`);
+      lines.push(`        <span class="rule-id">${finding.ruleId}</span>`);
+      lines.push(`        <span style="color: ${severityColors[finding.severity]}; font-weight: bold;">${finding.severity.toUpperCase()}</span>`);
       lines.push('      </div>');
-      linespush(`      <p><strong>File:</strong> ${finding.file}:${finding.line}</p>`);
-      linespush(`      <p>${finding.message}</p>`);
-      linespush(`      <div class="code">${escapeHtml(finding.code)}</div>`);
+      lines.push(`      <p><strong>File:</strong> ${finding.file}:${finding.line}</p>`);
+      lines.push(`      <p>${finding.message}</p>`);
+      lines.push(`      <div class="code">${escapeHtml(finding.code)}</div>`);
       if (finding.recommendation) {
-        linespush(`      <div class="recommendation"><strong>Recommendation:</strong> ${escapeHtml(finding.recommendation)}</div>`);
+        lines.push(`      <div class="recommendation"><strong>Recommendation:</strong> ${escapeHtml(finding.recommendation)}</div>`);
       }
       lines.push('    </div>');
     }
