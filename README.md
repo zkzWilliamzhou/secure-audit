@@ -1,5 +1,7 @@
 # SecureAudit - Browser Security Analyzer
 
+> **Install note (2026-12-03):** this project is not yet published to npm/PyPI. Install directly from GitHub until the first registry release.
+
 [![npm version](https://img.shields.io/npm/v/secure-audit.svg)](https://npmjs.org/package/secure-audit)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![Downloads](https://img.shields.io/npm/dt/secure-audit.svg)](https://npmjs.com/package/secure-audit)
@@ -9,7 +11,7 @@ AI-powered AST security scanner for frontend JavaScript/TypeScript code. Zero co
 ## 🚀 Quick Start
 
 ```bash
-npm install -g secure-audit
+npm install -g github:zkzWilliamzhou/secure-audit
 secure-audit scan ./src
 ```
 
@@ -68,7 +70,7 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '20'
-      - run: npm install -g secure-audit
+      - run: npm install -g github:zkzWilliamzhou/secure-audit
       - run: secure-audit scan ./src --format sarif > audit.sarif
       - uses: github/codeql-action/upload-sarif@v3
         with:
@@ -123,7 +125,7 @@ npm run test:security # Security rule tests
 
 ```bash
 # npm
-npm install -g secure-audit
+npm install -g github:zkzWilliamzhou/secure-audit
 
 # Homebrew (macOS)
 brew tap secure-audit/homebrew-secure-audit
