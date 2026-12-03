@@ -1,10 +1,8 @@
 # SecureAudit - Browser Security Analyzer
 
-> **Install note (2026-12-03):** this project is not yet published to npm/PyPI. Install directly from GitHub until the first registry release.
+> **Install note (2026-12-03):** this project is not yet published to npm/PyPI. Source version is 0.1.0. Install directly from GitHub until the first registry release.
 
-[![npm version](https://img.shields.io/npm/v/secure-audit.svg)](https://npmjs.org/package/secure-audit)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
-[![Downloads](https://img.shields.io/npm/dt/secure-audit.svg)](https://npmjs.com/package/secure-audit)
 
 AI-powered AST security scanner for frontend JavaScript/TypeScript code. Zero config, privacy-preserving, CI/CD integrated.
 
