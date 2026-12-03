@@ -1,5 +1,5 @@
 {
-  "name": "@zkzwilliamzhou/secure-audit",
+  "name": "@zkz-william/secure-audit",
   "version": "0.1.0",
   "description": "AI-powered AST security scanner for frontend JavaScript/TypeScript code. Zero config, privacy-preserving, CI/CD integrated.",
   "keywords": [
