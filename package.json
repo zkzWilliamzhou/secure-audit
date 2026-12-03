@@ -1,5 +1,5 @@
 {
-  "name": "secure-audit",
+  "name": "@zkzwilliamzhou/secure-audit",
   "version": "0.1.0",
   "description": "AI-powered AST security scanner for frontend JavaScript/TypeScript code. Zero config, privacy-preserving, CI/CD integrated.",
   "keywords": [
@@ -50,7 +50,7 @@
   },
   "devDependencies": {
     "@types/node": "^20.10.0",
-        "@types/jest": "^29.5.0",
+    "@types/jest": "^29.5.0",
     "jest": "^29.7.0",
     "ts-jest": "^29.1.0",
     "typescript": "^5.4.0",
